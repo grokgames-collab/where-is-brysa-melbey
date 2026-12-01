@@ -1,0 +1,10 @@
+screenshots-review/
+tools/countries.geojson
+tools/map.txt
+tools/playtest.py
+tools/shots_end.py
+tools/__pycache__/
+__pycache__/
+PROGRESS.md
+*.zip
+.DS_Store
